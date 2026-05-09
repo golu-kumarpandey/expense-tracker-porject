@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
+     <link rel="stylesheet" href="./src/output.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <title>Home page</title>
+</head>
+<body>
+
+   <div class="h-screen p-3"> 
+      
+        <div class="m-auto">
+             <h1 class="text-center font-bold text-3xl mb-2">Expense Tracker</h1> 
+             <div class="flex flex-row justify-center items-center flex-wrap mb-3 gap-2"> 
+                <input type="text" id="username" placeholder="name" class="p-1 bg-gray-600 border-2 text-amber-50 "/> 
+                <input type="email" id="useremail" placeholder="email" class="bg-gray-600 border-r-2 text-amber-50 p-1"/> 
+                 <input type="number" id="expenseAmount" placeholder="amount" class="bg-gray-600 border-r-2 text-amber-50 p-1"/> 
+                <input type="text" id="expenseDescription" placeholder="description" class="bg-gray-600 border-r-2 text-amber-50 p-1"/> 
+                <input type="text" id="expenseCategory" placeholder="category" class="bg-gray-600 border-r-2 text-amber-50 p-1"/> 
+               <button class="add-button bg-blue-600 text-amber-50 px-2 py-1 border-r cursor-pointer" id="addButton">Add</button> 
+               <button class="add-button bg-amber-300 text-black-500 px-2 py-1 border-r cursor-pointer" id="premiumButton">Premium</button> 
+                
+             </div>
+             <h1 class="font-semibold text-black mb-1 text-2xl">Expense List</h1>
+
+             <div class="flex flex-col gap-2 " id="expenseList">  
+
+             </div> 
+            <p class="font-bold text-2xl text-black-800 ml-auto mb-2">Total Amount: <span id="totalAmount" class="text-green-800 font-bold">0</span></p>  
+             
+             <h1 class="text-gray-700 text-3xl mb-3  font-bold">premium feture List</h1>
+            <div id="premiumContainer" class=""> 
+                
+
+            </div>
+
+
+        </div>
+
+
+   </div>
+    <script src="./javaScript/home.js"></script>
+    
+</body>
+</html>

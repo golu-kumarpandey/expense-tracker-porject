@@ -1,0 +1,114 @@
+###
+POST  http://localhost:3000/register 
+Content-Type: application/json 
+
+{
+    "name":"saurabh", 
+    "email":"saurabh.s.pandey@outlook.com" ,
+    "password" : "112233"
+}
+
+###
+POST  http://localhost:3000/login
+Content-Type: application/json 
+
+{
+    "name":"saurabh", 
+    "password" : "112233"
+} 
+
+###
+
+POST  http://localhost:3000/expense
+Content-Type: application/json 
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwibmFtZSI6InNhdXJhYmgiLCJlYW1pbCI6InNhdXJhYmgucy5wYW5kZXlAb3V0bG9vay5jb20iLCJpYXQiOjE3Nzc3MDI2Mjh9.kIZgP92uZz4WCsI2Tzcl8XcRroXFlNwXrBYVQpIaYXM
+
+{
+    "name": "saurabh",
+    "email": "saurabh@gmail.com",
+    "amount": 3000, 
+    "description": "this is the food", 
+    "category" : "food"
+}
+
+###
+GET http://localhost:3000/expense
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwibmFtZSI6InNhdXJhYmgiLCJlYW1pbCI6InNhdXJhYmgucy5wYW5kZXlAb3V0bG9vay5jb20iLCJpYXQiOjE3Nzc3MDI2Mjh9.kIZgP92uZz4WCsI2Tzcl8XcRroXFlNwXrBYVQpIaYXM
+
+###
+DELETE  http://localhost:3000/expense/4
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwibmFtZSI6InNhdXJhYmgiLCJlYW1pbCI6InNhdXJhYmgucy5wYW5kZXlAb3V0bG9vay5jb20iLCJpYXQiOjE3Nzc3MDI2Mjh9.kIZgP92uZz4WCsI2Tzcl8XcRroXFlNwXrBYVQpIaYXM
+
+###
+PUT  http://localhost:3000/expense/3
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwibmFtZSI6InNhdXJhYmgiLCJlYW1pbCI6InNhdXJhYmgucy5wYW5kZXlAb3V0bG9vay5jb20iLCJpYXQiOjE3Nzc3MDI2Mjh9.kIZgP92uZz4WCsI2Tzcl8XcRroXFlNwXrBYVQpIaYXM 
+
+{
+    "name": "golu pandey", 
+    "competed" : true
+}
+
+
+###
+POST  http://localhost:3000/payment/create-order
+Content-Type: application/json
+
+###
+GET http://localhost:3000/payment/payment-status
+    
+###
+GET http://localhost:3000/premium/17
+
+###
+POST  http://localhost:3000/ai
+Content-Type: application/json 
+
+{
+    "text": "this is the laptop"
+}
+ 
+# get regesteruserId  
+
+### 
+GET http://localhost:3000/register/?username=saurabh 
+ 
+###  
+Post http://localhost:3000/reset-create 
+Content-Type: application/json  
+
+{
+  "name": "gautam pandey",
+  "password": 112233,
+  "userId": 3
+}  
+
+###  
+Post http://localhost:3000/reset-create/813e4327-7d59-4b6d-b1bf-1083a8d65358 
+Content-Type: application/json  
+
+{
+  "email": "golu.g.pandey@outlook.com"
+}  
+
+####
+
+GET http://localhost:3000/reset-create/update-password/813e4327-7d59-4b6d-b1bf-1083a8d65358 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

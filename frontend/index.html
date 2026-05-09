@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker - Register</title>
+    <link href="./css/style.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body> 
+    <div class="bg-[#1F41A9] h-screen flex flex-col justify-center items-center">  
+         <div>  
+            <h1 class="font-bold text-white text-[40px] text-center">Register</h1> 
+            <p class="font-bold text-[18px] text-white mb-9.25">Please enter your Name, Login and your Password</p> 
+             
+             <div class="input-container"> 
+                 <img src="./assests/image/user.png" class="input-image"/> 
+                 <input class="input_box" type="text" placeholder="Username" id="userName"/>
+             </div>
+             <p class="error-msg" id="nameError"></p>
+             
+             <div class="input-container"> 
+                 <img src="./assests/image/user.png" class="input-image"/> 
+                 <input class="input_box" type="email" placeholder="Email" id="userEmail" />
+             </div>  
+              <p class="error-msg" id="emailError"></p>
+
+             <div class="input-container "> 
+                 <img src="./assests/image/lock.png" class="input-image"/> 
+                 <input class="input_box" type="password" placeholder="Password" id="password" />
+             </div> 
+             <p class="error-msg" id="passwordError"></p> 
+
+             
+
+             <div class="input-container input-container-green p-2.5 mb-1" id="submitBtn"> 
+                  <button class=" text-center w-full  text-cyan-50 cursor-grab">Register</button>
+             </div>  
+             <p class="error-msg" id="registerError"></p>
+             <p class="text-center text-amber-50 ">Already have an account ? <a href="./login.html" class="text-blue-500">Login!</a></p>
+.
+         </div>
+    </div>
+
+
+    
+   
+    <script src="./javaScript/register.js"></script>
+</body>
+</html>
